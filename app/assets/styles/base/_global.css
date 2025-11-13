@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto; 
+}
+
+.logo {
+    max-width: 200px;
+}
+
+a {
+    text-decoration: none;  
+    font-size: 1.35rem;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+h1 {
+    font-size: $h1-small-size;
+    @mixin atMedium {
+        font-size: $h1-size;
+    }
+}
+
+h2 {
+    text-align: center;
+    margin: 1.2rem 0 0 0;
+    font-size: 1.6rem;
+    @mixin atMedium {
+        font-size: 2.2rem;
+    }
+}
+
+p {
+    @mixin atMedium {
+        font-size: 1.1rem;
+    }
+    line-height: 1.6;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+ul li {
+    padding: .5rem .6rem;
+    @mixin atMedium {
+        padding: .5rem 1.2rem;
+        font-size: 1.1rem;
+    }
+}
+
+.section-container {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.centered {
+    margin: 0 auto;
+}
+
+i {
+    text-rendering: optimizeLegibility;
+}
+
+.btn {
+    padding: 0.8125rem 2rem;
+    background-color: $lightgold;
+    color: $black;
+    margin: 3rem 0 3rem 0;
+    font-size: 1.10rem;
+    transition: all ease 0.4s;
+
+    @mixin forSmall {
+        margin-top: 5rem;
+        font-size: 1rem;
+        padding: 0.8125rem 1.5rem;
+    }
+
+    &:hover {
+        border-radius: 25px;
+    }
+}
+
+.p-text {
+    font-style: italic;
+    font-size: 1.3rem;
+    color: #222;
+
+    span {
+        padding: 0 .5rem;
+    }
+
+    @mixin forSmall {
+        padding: 1rem;
+        font-size: 1.1rem;
+    }
+}

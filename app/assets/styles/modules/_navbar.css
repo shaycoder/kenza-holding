@@ -1,0 +1,44 @@
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+    background-color: $black;
+
+    @mixin forSmall {
+      background: linear-gradient(45deg, $gold, $black, $black, $gold);
+    }
+
+    img {
+        width: 100px;
+    }
+
+    a {
+      @mixin forSmall {
+        margin: 0 auto;
+      }
+    }
+
+    ul {
+      @mixin forSmall {
+        display: none;
+      }
+    }
+  }
+  
+  .menu {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .menu a {
+    @mixin goldGradient;
+    margin: 0 1rem;
+    font-size: 1.65rem;
+  }
+  
+  .menu a:hover {
+    text-decoration: underline;
+  }

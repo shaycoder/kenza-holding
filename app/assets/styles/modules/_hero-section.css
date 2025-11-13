@@ -1,0 +1,54 @@
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 3rem 3rem 3rem;
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(2deg, $gold, $black, $black);
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: url('../assets/images/bg-dubai.jpg') center center/cover no-repeat;
+        opacity: 0.3; /* Adjust transparency */
+        z-index: -1;
+    }
+
+    &__sec {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+        margin: 0 0 2rem 0;
+        
+        h1 {
+            text-align: center;
+            margin: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 2rem;
+            color: $lightgold;
+            line-height: 1.4;
+            max-width: 800px;
+
+            @mixin forSmall {
+                padding: 1rem;
+            }
+
+            span {
+                display: block;
+                @mixin forSmall {
+                    padding: 1rem 0 1rem 0;
+                }
+            }
+        }
+
+        img {
+            margin-top: 0;
+            padding-top: 0;
+            width: 500px;
+        }
+    }
+}

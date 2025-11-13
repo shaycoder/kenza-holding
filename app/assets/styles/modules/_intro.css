@@ -1,0 +1,67 @@
+.intro {
+    padding: 3rem 6rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+
+    @mixin forSmall {
+        padding: 1rem .5rem;
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        text-align: left;
+        color: $gold;
+        @mixin forSmall {
+            text-align: center;
+        }
+    }
+
+    p {
+        @mixin forSmall {
+            text-align: justify;
+        }
+    }
+
+    &__sec {
+        margin-block: 2rem 1rem;
+        place-content: center;
+        padding: 0 2rem;
+
+        @mixin forSmall {
+            margin-block: 0;
+        }
+    }
+
+    &__img {
+        place-self: center;
+        img {
+            border-radius: 25px;
+            @mixin forSmall {
+                padding: 1rem;
+            }
+        }
+        @mixin atMedium {
+            margin-top: 3rem;
+        }
+    }
+
+    ul li {
+        font-size: 1rem;
+        @mixin forSmall {
+            display: flex;
+            align-items: flex-start; /* top-align icon with first line of text */
+            line-height: 1.5;
+        }
+    }
+
+    ul li span {
+        margin-right: 3px;
+        color: $gold;
+        padding: 3rem .5rem;
+
+        @mixin forSmall {
+            padding: .1rem .7rem;
+        }
+    }
+}

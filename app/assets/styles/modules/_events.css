@@ -1,0 +1,28 @@
+.events {
+    padding: 1.2rem;
+    @mixin atMedium {
+        padding: 3rem 6rem;
+    }
+
+    &__btn-sec {
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    &__sec {
+        display: grid;
+        @mixin atMedium {
+            grid-template-columns: 1fr 1fr;
+            padding: 2rem 6rem;
+        }
+        gap: 2rem;
+    }
+}

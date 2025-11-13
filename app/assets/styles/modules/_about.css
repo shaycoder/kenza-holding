@@ -1,0 +1,50 @@
+.about {
+    background: $black;
+    color: $white;
+    margin: 0 auto;
+    background: radial-gradient(circle, $black, $black, $gold);
+
+    &__sec {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        
+        @mixin forSmall {
+            grid-template-columns: 1fr;
+        }
+
+        &__img {
+            @mixin forSmall {
+                order: 1;
+            }
+        }
+
+        &__details {
+            display: flex;
+            flex-direction: column;
+            place-content: center;
+            padding: 0 6rem;
+            margin: 0 auto;
+
+            @mixin forSmall {
+                order: 2;
+                padding: 1rem 2.5rem 2.5rem 2.5rem;
+            }
+        }
+    }
+
+    h2 {
+        text-align: left;
+        @mixin goldGradient;
+        font-size: 1.85rem;
+    }
+
+    ul li {
+        font-size: 1rem;
+    }
+
+    ul li span {
+        margin-right: 3px;
+        @mixin goldGradient;
+        padding: 3rem .5rem;
+    }
+}

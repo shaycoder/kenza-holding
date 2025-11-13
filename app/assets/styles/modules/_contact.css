@@ -1,0 +1,72 @@
+.contact-sec {
+    .container {
+        padding: 3rem;
+        background-color: #fff;
+    }
+
+    h2 {
+        color: $gold;
+        margin-bottom: 2.5rem;
+    }
+
+    .form-container {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        flex-direction: column;
+        gap: 2rem;
+        max-width: 1000px;
+
+        .website {
+            display: none;
+        }
+
+        div {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            @mixin atMedium {
+                width: 75%;
+            }
+        }
+
+        label {
+            color: $black;
+            padding-bottom: .5rem;
+        }
+
+        .input-txt, textarea {
+            padding: 1rem;
+            width: 100%;
+            background-color: #E8F0FE;
+            outline: none;
+            border: none;
+            color: #f7f7f7;
+            &::placeholder {
+                color: #858484;
+            }
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .input_btn {
+            padding: 1.1rem 2.2rem;
+            display: inline-block;
+            margin: 1.2rem auto;
+            transition: all ease 0.4s;
+            cursor: pointer;
+            color: $white;
+            background-color: $gold;
+            border: none;
+            text-transform: uppercase;
+            font-weight: 400;
+
+            &:hover {
+                border-radius: 25px;
+            }
+        }
+    }
+}
+
